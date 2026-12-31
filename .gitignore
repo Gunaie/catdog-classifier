@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# 环境
+.venv
+
+# 大数据与训练产物（不入库，按 README 可复现）
+dataset/
+models/
+weights/
+logs/
+data/
+*.log
+
+# IDE / 系统
+.screenshots/
+.DS_Store

@@ -1,0 +1,25 @@
+[project]
+name = "catdog-classifier"
+version = "0.1.0"
+description = "猫狗图像分类（PyTorch 迁移学习 + Tkinter 界面，工程化版）"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.6.0",
+    "pillow>=13.0.0",
+    "scikit-learn>=1.10.0",
+    "tensorboard>=2.22.0",
+    "torch==2.8.0+cu126",
+    "torchvision==0.23.0+cu126",
+    "tqdm>=4.70.2",
+]
+
+[[tool.uv.index]]
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+default = true
+
+# download.pytorch.org 在当前网络不可达，torch/torchvision 的 cu126 轮子改走阿里云镜像
+[tool.uv]
+find-links = ["https://mirrors.aliyun.com/pytorch-wheels/cu126/"]
+link-mode = "copy"
