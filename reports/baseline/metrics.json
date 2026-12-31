@@ -1,0 +1,12 @@
+{
+  "model": "simplecnn",
+  "img_size": 128,
+  "ckpt": "models/best_simplecnn.pth",
+  "num_test": 802,
+  "accuracy": 74.3142,
+  "precision": 75.3216,
+  "recall": 74.3389,
+  "f1_macro": 74.0689,
+  "roc_auc": 0.8061,
+  "report": "              precision    recall  f1-score   support\n\n         cat       0.70      0.84      0.77       400\n         dog       0.80      0.64      0.72       402\n\n    accuracy                           0.74       802\n   macro avg       0.75      0.74      0.74       802\nweighted avg       0.75      0.74      0.74       802\n"
+}

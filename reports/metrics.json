@@ -1,0 +1,12 @@
+{
+  "model": "resnet18",
+  "img_size": 224,
+  "ckpt": "models/best_resnet18.pth",
+  "num_test": 802,
+  "accuracy": 99.0025,
+  "precision": 99.0062,
+  "recall": 99.0037,
+  "f1_macro": 99.0025,
+  "roc_auc": 0.9995,
+  "report": "              precision    recall  f1-score   support\n\n         cat       0.99      0.99      0.99       400\n         dog       0.99      0.99      0.99       402\n\n    accuracy                           0.99       802\n   macro avg       0.99      0.99      0.99       802\nweighted avg       0.99      0.99      0.99       802\n"
+}

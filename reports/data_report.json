@@ -1,0 +1,143 @@
+{
+  "data_root": "dataset",
+  "created_at": "2026-12-30T23:15:50",
+  "classes": {
+    "cat": {
+      "count": 4005,
+      "ext": {
+        ".png": 4005
+      },
+      "corrupt": [],
+      "too_small": [
+        {
+          "file": "cat_0834.png",
+          "size": [
+            60,
+            60
+          ]
+        },
+        {
+          "file": "cat_1422.png",
+          "size": [
+            90,
+            59
+          ]
+        },
+        {
+          "file": "cat_2432.png",
+          "size": [
+            60,
+            41
+          ]
+        },
+        {
+          "file": "cat_3640.png",
+          "size": [
+            96,
+            60
+          ]
+        }
+      ]
+    },
+    "dog": {
+      "count": 4023,
+      "ext": {
+        ".png": 4023
+      },
+      "corrupt": [],
+      "too_small": [
+        {
+          "file": "dog_0629.png",
+          "size": [
+            74,
+            50
+          ]
+        },
+        {
+          "file": "dog_0926.png",
+          "size": [
+            60,
+            80
+          ]
+        },
+        {
+          "file": "dog_1173.png",
+          "size": [
+            75,
+            50
+          ]
+        },
+        {
+          "file": "dog_1322.png",
+          "size": [
+            60,
+            45
+          ]
+        },
+        {
+          "file": "dog_1379.png",
+          "size": [
+            70,
+            52
+          ]
+        },
+        {
+          "file": "dog_2066.png",
+          "size": [
+            60,
+            70
+          ]
+        },
+        {
+          "file": "dog_2186.png",
+          "size": [
+            60,
+            55
+          ]
+        },
+        {
+          "file": "dog_2650.png",
+          "size": [
+            61,
+            50
+          ]
+        },
+        {
+          "file": "dog_2963.png",
+          "size": [
+            58,
+            50
+          ]
+        },
+        {
+          "file": "dog_3144.png",
+          "size": [
+            69,
+            50
+          ]
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "warnings": [],
+  "duplicates": [],
+  "ok": true,
+  "size_stats": {
+    "count": 8028,
+    "width_min": 58,
+    "width_median": 320.0,
+    "width_max": 320,
+    "height_min": 41,
+    "height_median": 240.0,
+    "height_max": 320,
+    "area_median": 76800.0
+  },
+  "balance_ratio": 1.0045,
+  "counts": {
+    "cat": 4005,
+    "dog": 4023
+  },
+  "total": 8028,
+  "duplicate_groups": 0
+}
